@@ -28,8 +28,8 @@ You do **not** need to download chromedriver. Selenium Manager downloads the rig
 
 ## Run the tests
 ```bash
-git clone <this-repo-url>
-cd "Your First Ten UI Tests"
+git clone https://github.com/Gannahamdy/your-first-ten-ui-tests.git
+cd your-first-ten-ui-tests
 mvn test
 ```
 
